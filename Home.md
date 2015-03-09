@@ -1,1 +1,3 @@
-[Demo](https://github.com/Dizzypointed/toastCE/toastCE/demo/index.html)Welcome to the toastCE wiki!
+Welcome to the toastCE wiki!
+# Demo
+[Demo](https://github.com/Dizzypointed/toastCE/toastCE/demo/index.html)
